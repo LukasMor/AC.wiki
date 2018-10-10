@@ -1,0 +1,90 @@
+Ekonomická univerzita v Bratislave, Dolnozemská cesta 1, 852 35 Bratislava, 
+Fakulta Hospodárskej informatiky, Katedra aplikovanej informatiky
+
+
+
+
+
+
+
+Anonymní čokoholici
+
+
+
+
+
+
+Rok: 2018/2019
+Ročník: 1. ročník, 2. stupeň, denné štúdium
+Krúžok: 2. krúžok
+Študijný program: Informačný manažment
+Predmet: Softvérové inžinierstvo I
+Vyučujúci: doc. Ing. Martin Mišút, CSc.
+Cvičiaci: Ing. Igor Bandurič, PhD.
+Autori: Bc. Ján Lakatoš, Bc. Tomáš Melničák, Bc. Lukáš Moravčík, Bc. Peter Šáner
+
+1.	Organizácia tímu
+
+Tímlíder : 		Bc. Lukáš Moravčík 	– 25%
+Ďalší členovia tímu:	Bc. Ján Lakatoš 	– 25%
+Bc. Tomáš Melničák 	– 25%
+Bc. Peter Šáner 	– 25%
+
+Na vytváraní programového systému na spracovanie dát pre organizáciu Anonymní čokoholici sa podieľa štvorčlenný tím nazvaný Piráti. Na čele našej skupiny je tímlíder, ktorý riadi a schvaľuje prácu ostatným členom tímu. Pri zostavovaní tímu sme sa zhodli, že všetci členovia tímu odvedú rovnaký podiel práce a teda aj bodové hodnotenie bude rozdelené rovným dielom pre každého. 
+Práca na aplikácií prebieha prostredníctvom organizovaných osobných stretnutí, s využitím nasledovných technológií na internetovú komunikáciu:
+•	Facebook Messenger – pre efektívnu komunikáciu
+•	E-mail – pre zasielanie nekomprimovaných príloh 
+•	Skype – skupinové video hovory
+Úlohy tímu:
+V našom tíme sa nenachádzajú špecifické pozície a nikto z projektového tímu nemá na starosti konkrétnu fázu procesu výroby programového systému. Každá funkcionalita prechádza konzultáciou všetkých členov tímu.
+
+
+
+
+
+2.	Špecifikácia dokumentu
+
+Dokument opisuje základnú špecifikáciu aplikácie programového systému na spracovanie dát organizácie určenú na vyhľadávanie a poskytovanie odbornej pomoci pre čokoholikov. Tieto funkcie sa líšia v závislosti od toho, či je daný člen validovaný alebo, nevalidovaný alebo vystupuje poskytovateľ. Dokument poskytuje prehľad akým spôsobom daná webová aplikácia funguje a taktiež zahŕňa opis požiadaviek budúcich používateľov webovej aplikácie.
+
+2.1.	Funkčné požiadavky
+Aplikácia bude vykonávať tieto úkony: 
+Prihlásenie poskytovateľa – doplňujúce informácie: identifikačný kód, meno, priezvisko, e-mail, heslo, časová značka, rola
+Validácia člena – doplňujúce údaje: evidencia členov cez centrálu
+Fakturácia AC – doplňujúce údaje: prístupové práva členov a poskytovateľov
+Zoznam úkonov – doplňujúce údaje: zobrazenie nevalidovaného člena pri nesprávnom zadaní čísla alebo pri neuhradení mesačného poplatku
+Existencia služby – doplňujúce údaje: evidencia zapisovania údajov o poskytovaných službách (identifikačný kód, autor, názov, informácia, časová značka
+Poplatky služieb – doplňujúce údaje: overovanie vypisovania zoznamu činností
+Odosielanie e-mailov – doplňujúce údaje: odosielanie zoznamu úkonov 
+Náhľad záznamu prevodu peňazí – doplňujúce údaje: záznam ETP
+Kompletizačné reporty – vygenerovanie reportov pri požiadavke od manažéra týždenne alebo podľa potreby obsahujúce informácie člena
+
+2.2.	Výkonnostné požiadavky a nefunkčné požiadavky
+Požiadavkou pre našu webovú aplikáciu je aby bolo dostupná pre každého. To znamená aby softvér fungoval aj na menej výkonných počítačoch, alebo slabšom pripojení na internet. Nato aby aplikácia  správne fungovala bez komplikácií je odporúčané používať zariadenie s operačným systémom Windows 7 a vyšší s operačnou pamäťou aspoň 4GB.
+
+3.	ERD diagram
+ 
+
+
+
+
+4.	Use Case diagramy
+ 
+Use Case správy procedúr
+ 
+Use Case správy členov
+ 
+Use Case správy poskytovateľov
+ 
+Use Case správy manažéra
+ 
+
+
+
+
+
+
+
+
+ 
+
+
